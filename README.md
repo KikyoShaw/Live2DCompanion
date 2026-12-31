@@ -6,7 +6,7 @@
 
 - Tauri 2 无边框、透明、置顶窗口
 - 本地打包的 `live2d-widget` 运行时及异步 chunk
-- 本地 5 个 Live2D 演示模型：Hijiki、Haru 01、初音 Miku、Shizuku、Tororo
+- 本地 22 个 Live2D 演示模型：Chitose、Epsilon2.1、Gantzert Felixander、Haru 01/02、Haruto、Hibiki、Hijiki、Izumi、Koharu、Miku、Ni-j、Nico、Nietzsche、Nipsilon、Nito、Shizuku、Tororo、Tsumiki、Unitychan、Wanko、Z16
 - 下拉框切换模型，选择会保存在本地
 - 窗口拖动、最小化和关闭按钮
 - 离线状态提示
@@ -37,7 +37,7 @@ npm run dev
 
 ## 当前边界
 
-这一版没有 AI 请求、API Key、语音输入、TTS、长期记忆或系统工具调用。模型与运行时来自 npm 包，相关许可证分别保留在依赖包中；正式分发前需要确认 Live2D 模型和运行时的许可范围。
+这一版没有 AI 请求、API Key、语音输入、TTS、长期记忆或系统工具调用。Live2D Widget 和模型资源来自 npm 上对应的 `live2d-widget` / `live2d-widget-model-*` 包，模型包的上游仓库为 [live2d-widget-models](https://github.com/xiazeyu/live2d-widget-models)，许可证为 GPL-2.0；正式分发前需要确认 Live2D 模型和运行时的许可范围。
 
 角色状态目前只用于原型界面反馈。`L2Dwidget` 的公开 `init` 接口负责加载和配置模型，尚未在这一版中增加底层动作、表情或口型控制。模型切换会重新加载 Renderer，这是为了释放旧版 Widget 的 WebGL 画布和动画循环；该库没有公开的 destroy 接口。
 

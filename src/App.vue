@@ -11,11 +11,32 @@ type CompanionModel = {
 };
 
 const models: CompanionModel[] = [
-  { id: "hijiki", name: "Hijiki · 黑猫", jsonPath: "/models/hijiki/hijiki.model.json" },
+  { id: "chitose", name: "Chitose", jsonPath: "/models/chitose/chitose.model.json" },
+  { id: "epsilon2-1", name: "Epsilon2.1", jsonPath: "/models/epsilon2-1/Epsilon2.1.model.json" },
+  {
+    id: "gantzert-felixander",
+    name: "Gantzert Felixander",
+    jsonPath: "/models/gantzert-felixander/Gantzert_Felixander.model.json",
+  },
   { id: "haru01", name: "Haru 01", jsonPath: "/models/haru/haru01.model.json" },
+  { id: "haru02", name: "Haru 02", jsonPath: "/models/haru02/haru02.model.json" },
+  { id: "haruto", name: "Haruto", jsonPath: "/models/haruto/haruto.model.json" },
+  { id: "hibiki", name: "Hibiki", jsonPath: "/models/hibiki/hibiki.model.json" },
+  { id: "hijiki", name: "Hijiki · 黑猫", jsonPath: "/models/hijiki/hijiki.model.json" },
+  { id: "izumi", name: "Izumi", jsonPath: "/models/izumi/izumi.model.json" },
+  { id: "koharu", name: "Koharu", jsonPath: "/models/koharu/koharu.model.json" },
   { id: "miku", name: "初音 Miku", jsonPath: "/models/miku/miku.model.json" },
+  { id: "ni-j", name: "Ni-j", jsonPath: "/models/ni-j/ni-j.model.json" },
+  { id: "nico", name: "Nico", jsonPath: "/models/nico/nico.model.json" },
+  { id: "nietzsche", name: "Nietzsche", jsonPath: "/models/nietzsche/nietzche.model.json" },
+  { id: "nipsilon", name: "Nipsilon", jsonPath: "/models/nipsilon/nipsilon.model.json" },
+  { id: "nito", name: "Nito", jsonPath: "/models/nito/nito.model.json" },
   { id: "shizuku", name: "Shizuku", jsonPath: "/models/shizuku/shizuku.model.json" },
   { id: "tororo", name: "Tororo", jsonPath: "/models/tororo/tororo.model.json" },
+  { id: "tsumiki", name: "Tsumiki", jsonPath: "/models/tsumiki/tsumiki.model.json" },
+  { id: "unitychan", name: "Unitychan", jsonPath: "/models/unitychan/unitychan.model.json" },
+  { id: "wanko", name: "Wanko", jsonPath: "/models/wanko/wanko.model.json" },
+  { id: "z16", name: "Z16", jsonPath: "/models/z16/z16.model.json" },
 ];
 
 const modelStorageKey = "live2d-companion.selected-model";
